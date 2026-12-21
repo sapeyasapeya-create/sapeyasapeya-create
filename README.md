@@ -1,15 +1,26 @@
-# Bonjour 👋 Je suis Sophonie Sapeya Kanedja
+# Sophonie Sapeya Kanedja
 
-**Salesforce DevOps** — je conçois et livre des solutions Salesforce avec une approche DevOps : automatisation, tests, documentation et livraison continue.
+## Salesforce Administrator, Developer & DevOps — Ottawa
 
-## Portfolio
+J’interviens sur l’administration, l’automatisation et le développement Salesforce, avec une approche DevOps axée sur la qualité, les tests et la documentation.
 
-- 🌐 [Démo en ligne du portfolio](https://muse.ai/s/portfolio-professionnel-premium-xcxo75mxymk2xbe/tptntZ0Sn5FeYMuUsuwo9ojXuqV96S6dQkAyug6__3Q)
-- 📂 [Dépôt du portfolio professionnel premium](https://github.com/sapeyasapeya-create/portfolio-professionnel-premium)
+### Compétences
+- **Administration :** Flow, rapports et tableaux de bord, permissions (profils, ensembles d’autorisations et règles de partage), configuration des objets et des processus
+- **Développement :** Apex, Lightning Web Components (LWC), SOQL
+- **DevOps :** Salesforce CLI (SFDX), GitHub Actions, intégration et déploiement continus, revues de code
 
-## Points saillants
+### Projet de démonstration
+**ServiceFlow** — projet Salesforce de démonstration réalisé avec des **données fictives uniquement**. Il ne représente ni un client ni un environnement de production.
 
-- 33 pull requests fusionnées pour le portfolio
-- Études de cas et documentation détaillées
-- Tests Vitest 28/28 et Playwright 9/9 réussis
-- CI/CD préparée
+### Preuves et formation
+- 33 pull requests fusionnées sur GitHub
+- Trailhead Explorer
+- Préparation en cours : Salesforce Administrator, puis Platform Developer I
+- Aucune certification Salesforce revendiquée pour le moment
+
+### Disponibilité
+Missions Salesforce à distance ou à Ottawa — TJM indicatif : **200 USD/jour**.
+
+### Liens
+- [Portfolio](https://sapeyasapeya-create.github.io/portfolio-professionnel-premium/)
+- [LinkedIn](https://www.linkedin.com/in/sophonie-sapeya-kanedja-5459361a9/)

@@ -1,16 +1,15 @@
-## Hi there 👋
+# Bonjour 👋 Je suis Sophonie Sapeya Kanedja
 
-<!--
-**sapeyasapeya-create/sapeyasapeya-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Salesforce DevOps** — je conçois et livre des solutions Salesforce avec une approche DevOps : automatisation, tests, documentation et livraison continue.
 
-Here are some ideas to get you started:
+## Portfolio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌐 [Démo en ligne du portfolio](https://muse.ai/s/portfolio-professionnel-premium-xcxo75mxymk2xbe/tptntZ0Sn5FeYMuUsuwo9ojXuqV96S6dQkAyug6__3Q)
+- 📂 [Dépôt du portfolio professionnel premium](https://github.com/sapeyasapeya-create/portfolio-professionnel-premium)
+
+## Points saillants
+
+- 33 pull requests fusionnées pour le portfolio
+- Études de cas et documentation détaillées
+- Tests Vitest 28/28 et Playwright 9/9 réussis
+- CI/CD préparée

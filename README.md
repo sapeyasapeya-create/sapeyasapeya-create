@@ -1,6 +1,6 @@
 # Sophonie Sapeya Kanedja
 
-## Ingénieur DevOps
+## Ingénieur DevOps | Ingénieur en génie logiciel | Développeur Salesforce et automatisation IA | 61 PR fusionnées | Ottawa
 
 **[Voir mon portfolio professionnel et mon CV](https://sapeyasapeya-create.github.io/portfolio-professionnel-premium/)**
 

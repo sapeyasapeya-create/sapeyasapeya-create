@@ -1,26 +1,37 @@
 # Sophonie Sapeya Kanedja
 
-## Salesforce Administrator, Developer & DevOps — Ottawa
+## Ingénieur en génie logiciel
 
-J’interviens sur l’administration, l’automatisation et le développement Salesforce, avec une approche DevOps axée sur la qualité, les tests et la documentation.
+**[Voir mon portfolio professionnel et mon CV](https://sapeyasapeya-create.github.io/portfolio-professionnel-premium/)**
+
+Portfolio : https://sapeyasapeya-create.github.io/portfolio-professionnel-premium/
+
+- **61 PR fusionnées**
+- Basée à Ottawa, bilingue français-anglais
+- Spécialisée en développement logiciel, administration et automatisation Salesforce, et DevOps, avec une approche axée sur la qualité, les tests et la documentation.
 
 ### Compétences
-- **Administration :** Flow, rapports et tableaux de bord, permissions (profils, ensembles d’autorisations et règles de partage), configuration des objets et des processus
-- **Développement :** Apex, Lightning Web Components (LWC), SOQL
-- **DevOps :** Salesforce CLI (SFDX), GitHub Actions, intégration et déploiement continus, revues de code
+
+- **Génie logiciel :** conception, développement, tests, revues de code et documentation
+- **Salesforce :** administration, Flow, rapports et tableaux de bord, permissions (profils, ensembles d’autorisations), Apex, Lightning Web Components (LWC), SOQL
+- **Développement Web :** HTML, CSS, JavaScript, React, Node.js, MongoDB
+- **Programmation :** Python, JavaScript, Apex
+- **DevOps et outils :** Git, GitHub, GitHub Actions, Salesforce CLI (SFDX), intégration et déploiement continus (CI/CD)
+- **Langues :** français et anglais
+
+### Réalisations
+
+- **61 PR fusionnées**
+- 15 dépôts publics
+- 14 déploiements GitHub Pages
+- 23 Pages publiées
 
 ### Projet de démonstration
-**ServiceFlow** — projet Salesforce de démonstration réalisé avec des **données fictives uniquement**. Il ne représente ni un client ni un environnement de production.
 
-### Preuves et formation
-- 33 pull requests fusionnées sur GitHub
-- Trailhead Explorer
-- Préparation en cours : Salesforce Administrator, puis Platform Developer I
-- Aucune certification Salesforce revendiquée pour le moment
-
-### Disponibilité
-Missions Salesforce à distance ou à Ottawa — TJM indicatif : **200 USD/jour**.
+**ServiceFlow** — projet Salesforce de démonstration réalisé avec des **données fictives uniquement**.
 
 ### Liens
-- [Portfolio](https://sapeyasapeya-create.github.io/portfolio-professionnel-premium/)
-- [LinkedIn](https://www.linkedin.com/in/sophonie-sapeya-kanedja-5459361a9/)
+
+- **Portfolio professionnel et CV :** https://sapeyasapeya-create.github.io/portfolio-professionnel-premium/
+- **Profil GitHub :** https://github.com/sapeyasapeya-create
+- **Projets :** https://github.com/sapeyasapeya-create?tab=repositories

@@ -1,6 +1,6 @@
 # Sophonie Sapeya Kanedja
 
-## Ingénieur en génie logiciel
+## Ingénieur DevOps
 
 **[Voir mon portfolio professionnel et mon CV](https://sapeyasapeya-create.github.io/portfolio-professionnel-premium/)**
 
